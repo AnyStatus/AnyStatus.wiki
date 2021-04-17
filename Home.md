@@ -1,1 +1,1 @@
-Welcome to the AnyStatus wiki!
+Welcome to AnyStatus wiki!
